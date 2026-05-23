@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Publiceras inte
+systemprompt.md
+claude_desktop_config.example.json
+artikel-15-byggklossar-key-points.md
+linkedin-inlagg-verktygslada.md
+substack-verktygslada-samhallsforstaelse.md
+
+# Installationsartefakter — källkoden finns i skills/
+*.skill

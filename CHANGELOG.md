@@ -1,0 +1,16 @@
+# Ändringslogg
+
+Alla märkbara ändringar i det här projektet dokumenteras i den här filen.
+
+Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.0.0/)
+och versionshanteringen följer [Semantic Versioning](https://semver.org/lang/sv/).
+
+## [Unreleased]
+
+## [1.0.0] — 2026-05-23
+
+### Tillagt
+- `kb-riksdagstryck-sok`: sökning i KB:s digitaliserade riksdagstryck (ståndsriksdagen 1521–1866). Automatisk expansion av moderna söktermer till historiska stavningsvarianter och latinsk terminologi. Stöd för sex stånd: adel, präster, borgare, bönder, bihang, riksdagsbeslut. Periodmappningar 1521–1866 inkl. gustavianska tiden.
+- `sok-nordisk`: nordisk parlaments- och lagstiftningssökning. Automatisk termexpansion till norska (bokmål/nynorsk), danska, finska och isländska. Parallellt anrop mot alla tillgängliga nor_/dk_/fi_/is_-verktyg. Vägledning för val av länderscope, hantering av 403-svar från Alþingi och fallback vid noll relevanta träffar.
+- `sok-flersprakigt`: flerspråkig sökning i svenska rättsliga och vetenskapliga databaser. Expansion till svenska, engelska, franska, tyska, norska, danska och finska. Täcker EU-rätt (CELLAR), ECHR HUDOC, KB Publicera och DiVA.
+- `remissammanstallning`: orkestreringsworkflow i 12 steg för formella remissammanställningar av SOU, Ds, betänkanden och lagrådsremisser. Orkestrerar riksdagens öppna data (rd_-verktyg) och regeringens remissdata (gov_-verktyg). Hård regel: en förslags-/bedömningsruta = ett H2-avsnitt. Obligatorisk stopp-punkt för val av omfattning (hela dokumentet / specifika kapitel / enskilda rutor) innan synpunktsinsamling startar.
