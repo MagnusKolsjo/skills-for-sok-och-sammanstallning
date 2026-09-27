@@ -75,6 +75,14 @@ För de träffar som är mest relevanta:
 
 Bedöm källtypen: preprints (arXiv, OSF) är inte granskade; examensarbeten är inte forskning; citeringsantal säger något om genomslag men inget om kvalitet.
 
+**Arbetsbiblioteket** (om `discovery_spara` finns i verktygslistan) är rätt verktyg när publikationerna ska analyseras eller citeras:
+
+- `discovery_spara(kalla=…, id=…, projekt="rapportens namn")` sparar posten med abstract, referens och — om en öppen kopia finns — fulltexten i numrerade stycken. `fulltext_status` säger om fulltexten hittades.
+- `discovery_sok_i_bibliotek(fraga, projekt=…)` hittar stycken i de sparade texterna, även på andra språk än frågan (semantisk sökning).
+- `discovery_las(post_id, stycke=…, kontext=1)` ger den sammanhängande texten kring ett stycke, med sida och teckenposition — det är underlaget för ett ordagrant citat.
+
+Spara bara det användaren faktiskt vill arbeta vidare med; fråga hellre än att spara hela träfflistan.
+
 ## Steg 6 — Presentera
 
 **Svara alltid på användarens språk.** För varje publikation:
@@ -89,6 +97,7 @@ Bedöm källtypen: preprints (arXiv, OSF) är inte granskade; examensarbeten är
 ```
 
 - **Citat återges alltid på originalspråket**, med översättning intill. En översättning presenteras aldrig som citat.
+- Citat ur arbetsbiblioteket anges med sida (fältet `sida`) och referens; citera bara text du läst med `discovery_las`. `begransad: true` betyder att bara ett utdrag får visas.
 - Citera aldrig ordagrant ur ett kapat abstract (`sammanfattning_kapad: true`) — hämta hela texten med `discovery_hamta` först.
 - **Erbjud originaltexten** när du har översatt eller sammanfattat: "Vill du se abstractet på originalspråket?"
 - Fältet `sprak` anger originalspråket (ISO 639-1). Det kan saknas eller vara automatiskt gissat av källan; ange då språket efter titelns språk och säg att det är din bedömning.

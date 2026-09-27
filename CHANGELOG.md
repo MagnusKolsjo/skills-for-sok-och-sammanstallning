@@ -8,7 +8,7 @@ och versionshanteringen följer [Semantic Versioning](https://semver.org/lang/sv
 ## [Unreleased]
 
 ### Tillagt
-- `sok-vetenskapligt`: flerspråkig vetenskaplig litteratursökning via Discovery-servern. Språkplan med `discovery_expandera` (frågans språk och engelska alltid; tyska, franska och spanska inom humaniora, samhällsvetenskap, juridik och utbildning; landets språk när frågan gäller ett land), varianter per språk som etablerade fackbegrepp, sökning med `discovery_sok`, fördjupning, presentation på användarens språk med originalspråk och originalcitat, och referenser med `discovery_citera`.
+- `sok-vetenskapligt`: flerspråkig vetenskaplig litteratursökning via Discovery-servern. Språkplan med `discovery_expandera` (frågans språk och engelska alltid; tyska, franska och spanska inom humaniora, samhällsvetenskap, juridik och utbildning; landets språk när frågan gäller ett land), varianter per språk som etablerade fackbegrepp, sökning med `discovery_sok`, fördjupning, presentation på användarens språk med originalspråk och originalcitat, och referenser med `discovery_citera`. Arbetsbiblioteket (`discovery_spara`, `discovery_sok_i_bibliotek`, `discovery_las`) för analys och citat med sidangivelse.
 
 ### Ändrat
 - `sok-flersprakigt`: Discovery som valfri källa för internationell vetenskaplig och rättsvetenskaplig litteratur.
