@@ -32,9 +32,9 @@ Avgör om frågan gäller **primärkällor** (domar, lagstiftning) eller **sekun
 |---|---|---|
 | ECHR-dom eller praxis från Europadomstolen | HUDOC | KB Publicera, DiVA |
 | EU-direktiv, förordning, CJEU-dom | EUR-Lex (CELLAR) | KB Publicera, DiVA |
-| Vetenskaplig artikel i tidskrift | KB Publicera | HUDOC, CELLAR |
+| Vetenskaplig artikel i tidskrift | KB Publicera (+ Discovery för internationell litteratur) | HUDOC, CELLAR |
 | Avhandling, akademisk rapport, examensarbete | DiVA | HUDOC, CELLAR |
-| Rättsvetenskaplig doktrin och juridisk litteratur | DiVA + KB Publicera | HUDOC, CELLAR |
+| Rättsvetenskaplig doktrin och juridisk litteratur | DiVA + KB Publicera (+ Discovery för internationell doktrin) | HUDOC, CELLAR |
 | Rättsvetenskaplig analys av ECHR- eller EU-rätt | DiVA + KB Publicera + HUDOC/CELLAR | — |
 | Bred fråga utan specificerad källtyp | Alla relevanta databaser | — |
 
@@ -50,6 +50,7 @@ Kontrollera din verktygslista — använd bara verktyg som faktiskt finns där:
 | KB Publicera | `publicera_sok` | söksträng från Steg 1 (kommaseparerad) |
 | HUDOC | `echr_search`, `echr_hamta_svenska_mal`, `echr_hamta_dom`, `echr_hitta_via_ecli` | engelska + franska |
 | EUR-Lex | verktyg vars namn börjar med `cellar_` | engelska + franska + tyska |
+| Discovery (internationell vetenskaplig litteratur) | `discovery_sok` | alla språk, som `q={"sv": …, "en": …, "de": …, "fr": …}` med `amne="juridik"` |
 
 ### Steg 3 — Kör sökning och presentera resultat
 
@@ -58,6 +59,8 @@ Anropa varje vald databas **exakt en gång**. Kör parallellt om flera databaser
 **DiVA-Portal** — skicka söksträng från Steg 1 direkt som `sokterm`. Varje träff har ett `epistemisk_status`-fält (1–7) — lyfta fram detta i presentationen så användaren ser källans tillförlitlighet direkt.
 
 **KB Publicera** — skicka söksträng från Steg 1 direkt som `sokterm`. Dela aldrig upp i flera anrop per språkgrupp — servern hanterar OR-logiken internt.
+
+**Discovery** — ett anrop med termerna grupperade per språk i stället för kommaseparerade: `q={"sv": "rättssäkerhet", "en": "rule of law", "de": "Rechtsstaatlichkeit", "fr": "État de droit"}`, `amne="juridik"`. Servern ger varje källa rätt språk. För en fullständig vetenskaplig litteratursökning, se skillen `sok-vetenskapligt`.
 
 **HUDOC** — ett anrop med engelska + franska termer. Lägg till franska i ett nytt anrop bara om engelska gav noll träffar.
 
